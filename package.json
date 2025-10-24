@@ -1,0 +1,19 @@
+{
+  "name": "lmpop",
+  "version": "1.0.5",
+  "description": "'Lightweight popup and toast message library for the browser.'",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "toast",
+    "popup",
+    "alert",
+    "confirm",
+    "browser",
+    "vanilla-js"
+  ],
+  "author": "Ali Mashal Frozan",
+  "license": "ISC"
+}
